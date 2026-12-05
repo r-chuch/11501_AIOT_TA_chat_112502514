@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp">
+    <TextView android:id="@+id/tvHello" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:text="Client Canvas" />
+    <FrameLayout android:id="@+id/canvasContainer" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:background="#EEEEEE" android:layout_marginVertical="8dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/btnUndo" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Undo" />
+        <Button android:id="@+id/btnErase" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Erase" />
+        <Button android:id="@+id/btnClearMine" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Clear" />
+        <Button android:id="@+id/btnLeave" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Leave" />
+    </LinearLayout>
+</LinearLayout>
